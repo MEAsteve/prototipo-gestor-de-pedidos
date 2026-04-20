@@ -10,32 +10,6 @@ Incluye funcionalidades de registro, inicio de sesión con intentos limitados y 
 
 ---
 
-## 🎯 Objetivos de aprendizaje
-
-* Uso de funciones (`def`)
-* Manejo de listas y diccionarios
-* Aplicación de métodos como:
-
-  * `append`
-  * `remove`
-  * `sort`
-* Implementación de login con control de intentos
-* Organización del código en módulos
-
----
-
-## 📁 Estructura del proyecto
-
-```
-mi_restaurante/
-│
-├── main.py        # Archivo principal
-├── usuarios.py    # Registro y login
-└── ventas.py      # Gestión de ventas
-```
-
----
-
 ## 🔐 Funcionalidades
 
 ### 👤 Usuarios
@@ -57,59 +31,6 @@ mi_restaurante/
 
 ---
 
-## ▶️ Ejecución del programa
-
-1. Clonar el repositorio:
-
-```
-git clone https://github.com/tu-usuario/tu-repo.git
-```
-
-2. Entrar a la carpeta:
-
-```
-cd mi_restaurante
-```
-
-3. Ejecutar:
-
-```
-python main.py
-```
-
----
-
-## 🧠 Tecnologías utilizadas
-
-* Python 3
-
----
-
-## 📊 Ejemplo de estructura de venta
-
-```python
-{
-    "idVenta": 1,
-    "nombreCliente": "Juan",
-    "numeroMesa": 5,
-    "platoPrincipal": "Pizza",
-    "valorConsumo": 25000,
-    "metodoPago": "EFECTIVO",
-    "estadoPedido": "ENTREGADO"
-}
-```
-
----
-
-## 📌 Mejoras futuras
-
-* Validación de datos de entrada
-* Persistencia de datos (archivos o base de datos)
-* Interfaz gráfica
-* Encriptación de contraseñas
-
----
-
 ## 👨‍💻 Autor
-
-Proyecto desarrollado como ejercicio académico para práctica de Python.
+Marlon Steve Echavarria
+Kevin Laverde Montoya.
