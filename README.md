@@ -31,6 +31,6 @@ Incluye funcionalidades de registro, inicio de sesión con intentos limitados y 
 
 ---
 
-## 👨‍💻 Autor
-Marlon Steve Echavarria
-Kevin Laverde Montoya.
+## 👨‍💻 Autores
+* Marlon Steve Echavarria.
+* Kevin Laverde Montoya.
